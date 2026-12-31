@@ -121,26 +121,26 @@ Vodafone-Cash-Dashboard/
 
 The landing page states the question, shows the three headline numbers (EGP 24.66M paid, EGP 253.3K cashback, -EGP 127.3K net revenue) and routes to the Overview, Problem and What-If pages.
 
-### 2. The Problem
-<p align="center">
-  <img src="./Dashboard%20Previews/Problem%20Page.png" alt="Vodafone Cash: the problem page" width="95%">
-</p>
-
-Five KPI cards (product, fees earned, cashback paid, paid amount, net revenue), the fees to cashback to net bridge, the 76% losing-transaction share, the status split, net revenue as a share of amount by band, and average cashback against average fee.
-
-### 3. Overview, Page 1
+### 2. Overview, Page 1
 <p align="center">
   <img src="./Dashboard%20Previews/1-%20Overview%20Page.png" alt="Vodafone Cash: overview page in light mode" width="95%">
 </p>
 
 Transaction count, users, paid amount and average transaction, the monthly paid amount line, device share, paid amount by location and by payment method, with the filter panel on the left.
 
-### 4. Overview, Page 2 (dark mode)
+### 3. Overview, Page 2 (dark mode)
 <p align="center">
   <img src="./Dashboard%20Previews/2-%20Overview%20Page.png" alt="Vodafone Cash: overview page in dark mode" width="95%">
 </p>
 
 The same Overview page in the workbook's dark theme. The theme switch sits in the header on every page.
+
+### 4. The Problem
+<p align="center">
+  <img src="./Dashboard%20Previews/Problem%20Page.png" alt="Vodafone Cash: the problem page" width="95%">
+</p>
+
+Five KPI cards (product, fees earned, cashback paid, paid amount, net revenue), the fees to cashback to net bridge, the 76% losing-transaction share, the status split, net revenue as a share of amount by band, and average cashback against average fee.
 
 ### 5. What-If, Policy Simulator
 <p align="center">
