@@ -64,22 +64,22 @@ The workbook uses **Power Pivot** with a star schema around one fact table, plus
 
 ### 🗂️ Workbook Layout
 
-`Vodafone Cash.xlsm` holds the dashboards, the pivot layer and the model. `Data/TRU.xlsx` holds the source table and the pivot sheets that back the dashboards:
+`Vodafone Cash.xlsm` holds the dashboards, the pivot layer and the model. `Data/digital_wallet_transactions.xlsx` holds the source table that feeds them:
 
 | Sheet group | What it holds |
 | :--- | :--- |
 | `Home`, `Main Dashboard`, `Category & Product Dashboard`, `User & Merchant Dashboard`, `Method & D.Type Dashboards`, `Analytics1 Dashboard`, `Analytics2 Dashboard` | The dashboard pages: navigation, KPIs, charts and slicers |
 | `digital_wallet_transactions` | The raw 5,000-row transaction table |
-| `Main Pivot Tables`, `Category & Product Pivot Tables`, `User & Merchant Pivot Tables`, `Method & D.Type Pivot Tables`, `Analytics1 Pivot Tables`, `Analytics2 Pivot Tables` | The PivotTables and helper ranges each dashboard reads |
+| `Main Pivot Tables`, `Category & Product Pivot Tables`, `User & Merchant Pivot Tables`, `Method & D.Type Pivot Tables`, `Analytics1 Pivot Tables`, `Analytics2 Pivot Tables` | The PivotTables and helper ranges each dashboard reads, inside `Vodafone Cash.xlsm` |
 
 ## Getting Started
 
 1. Open `Vodafone Cash.xlsm` in Microsoft Excel 2019 or Microsoft 365 with macros and data connections enabled. The workbook uses Power Pivot, so Excel for the web will not open the model.
-2. The source data is `Data/TRU.xlsx`, sheet `digital_wallet_transactions`. If Excel asks for the source location, point it at the `Data/` folder and refresh the pivot tables and the data model.
+2. The source data is `Data/digital_wallet_transactions.xlsx`, sheet `digital_wallet_transactions`. If Excel asks for the source location, point it at the `Data/` folder and refresh the pivot tables and the data model.
 3. `Dashboard Previews/` holds a screenshot of every page, so the report can be followed without opening the workbook.
 4. On the What-If page, pick one value per parameter (cashback rate, cashback cap, fee share, block cashback on failed payments) and read the savings, the monthly cashback against fees, and the cashback by amount band.
 
-What is in the repository: the macro-enabled workbook, the `Data/` workbooks, the `Dashboard Previews/` screenshots, the README and the licence.
+What is in the repository: the macro-enabled workbook, the `Data/` workbook, the `Dashboard Previews/` screenshots, the README and the licence.
 
 ### 📁 Repository Structure
 
@@ -93,7 +93,6 @@ Vodafone-Cash-Dashboard/
 │   ├── What-If Page.png
 │   └── Model.png
 ├── Data/
-│   ├── TRU.xlsx
 │   └── digital_wallet_transactions.xlsx
 ├── Vodafone Cash.xlsm
 ├── LICENSE
